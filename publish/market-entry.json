@@ -1,0 +1,28 @@
+{
+  "updated": "2026-11-27",
+  "count": 1,
+  "categories": {
+    "tools": {
+      "zh": "工具与能力",
+      "en": "Tools & Capabilities"
+    }
+  },
+  "plugins": [
+    {
+      "name": "dsh-user-simulator",
+      "owner": "mqddty",
+      "url": "https://github.com/mqddty/dsh-user-simulator",
+      "page": "https://awesome-dsh-plugin.com/p/mqddty/dsh-user-simulator/",
+      "category": "tools",
+      "description": {
+        "zh": "对话模拟：从你本人说过的话里学会你怎么回答，产出「你大概会这么答」的候选回复，并给出风格依据与置信度；附带只读的画像工具。只起草，不代发，平时零输出。",
+        "en": "Conversation simulation: learns how you answer from your own messages, then drafts candidate replies in your voice with a style rationale and a confidence level. Includes a read-only profile report. Drafting only, never sends, silent until asked."
+      },
+      "npm": "dsh-user-simulator",
+      "version": "0.3.0",
+      "stars": 0,
+      "install": "dsh plugin --profile web add dsh-user-simulator",
+      "added": "2026-11-22"
+    }
+  ]
+}

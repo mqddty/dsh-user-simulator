@@ -1,0 +1,29 @@
+# ============================================================================
+# dsh-user-simulator — bundle patch
+# ============================================================================
+# This is the plugin's "mount declaration": DSH stacks every bundle layer's
+# patch when it boots, so installing this package inserts its one row below
+# into the profile's plugin tree.
+#
+#   dsh plugin --profile web add dsh-user-simulator
+#   # or, from a local checkout:
+#   dsh plugin --profile web add link:<absolute path to this directory>
+#
+# The row needs no config to work. Every tunable has a default inside the
+# plugin; override only the ones you care about, for example:
+#
+#   - insert:
+#       - id: dsh-user-simulator
+#         name: dsh-user-simulator
+#         config:
+#           candidates: 3           # 1..3 candidates per call
+#           maxChars: 200           # per-candidate character budget
+#           maxOtherSessions: 3     # extra sessions read when this one is thin
+#           maxEvidenceMessages: 400
+#           maxEvidenceChars: 48000
+#           timeoutMs: 60000
+# ============================================================================
+
+- insert:
+    - id: dsh-user-simulator
+      name: dsh-user-simulator

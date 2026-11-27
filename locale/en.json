@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Conversation simulation",
+    "description": "Registers two tools that run only when the user asks for them: simulate_user_reply drafts candidate replies in the user's voice for one specific question, and user_style_profile reports the answer habits it has measured, read-only. Nothing runs in the background, nothing is output unprompted, and nothing is ever sent on the user's behalf."
+  }
+}

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="Conversation simulation: a dashed speech bubble behind a solid one">
+  <defs>
+    <linearGradient id="dsh-user-simulator-fill" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6B8AFF"/>
+      <stop offset="1" stop-color="#3B57E0"/>
+    </linearGradient>
+  </defs>
+  <!-- The simulated voice: dashed, still forming. -->
+  <rect x="46" y="12" width="70" height="48" rx="14" fill="none" stroke="#9DB0FF" stroke-width="4" stroke-dasharray="7 6"/>
+  <g fill="#9DB0FF">
+    <circle cx="66" cy="36" r="3.4"/>
+    <circle cx="80" cy="36" r="3.4"/>
+    <circle cx="94" cy="36" r="3.4"/>
+  </g>
+  <!-- The real voice: solid, with the reply it would produce. -->
+  <rect x="12" y="56" width="78" height="54" rx="16" fill="url(#dsh-user-simulator-fill)"/>
+  <g fill="#FFFFFF">
+    <circle cx="34" cy="83" r="4.6"/>
+    <circle cx="48" cy="83" r="4.6"/>
+    <circle cx="62" cy="83" r="4.6"/>
+  </g>
+</svg>

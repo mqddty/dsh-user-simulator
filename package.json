@@ -1,0 +1,58 @@
+{
+  "name": "dsh-user-simulator",
+  "version": "0.3.0",
+  "description": "Simulate how you would answer: learn your reply style from session history, then draft candidates in your own voice. · 对话模拟：学习你回答问题的逻辑与口吻，产出「你大概会这么答」的候选回复。",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "deepseek",
+    "conversation",
+    "simulation",
+    "persona",
+    "writing-style",
+    "tool"
+  ],
+  "type": "module",
+  "main": "lib/index.js",
+  "icon": "./icon.svg",
+  "exports": {
+    ".": "./lib/index.js",
+    "./lib/*.js": "./lib/*.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    "locale",
+    "icon.svg",
+    "cordis.patch.yml",
+    "README.md",
+    "README.zh.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "scripts": {
+    "test": "node test/run.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "author": "mqddty",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mqddty/dsh-user-simulator.git"
+  },
+  "homepage": "https://github.com/mqddty/dsh-user-simulator#readme",
+  "bugs": {
+    "url": "https://github.com/mqddty/dsh-user-simulator/issues"
+  },
+  "license": "MIT"
+}
